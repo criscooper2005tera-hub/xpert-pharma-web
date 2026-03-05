@@ -229,17 +229,19 @@ export const Navbar = () => {
                                             href="https://instagram.com/xpertpharma"
                                             target="_blank"
                                             rel="noopener noreferrer"
+                                            aria-label="Síguenos en Instagram"
                                             className="text-white/60 hover:text-accent transition-colors"
                                         >
-                                            <Instagram size={20} />
+                                            <Instagram size={20} aria-hidden="true" />
                                         </a>
                                         <a
                                             href="https://linkedin.com/company/xpertpharma"
                                             target="_blank"
                                             rel="noopener noreferrer"
+                                            aria-label="Síguenos en LinkedIn"
                                             className="text-white/60 hover:text-accent transition-colors"
                                         >
-                                            <Linkedin size={20} />
+                                            <Linkedin size={20} aria-hidden="true" />
                                         </a>
                                     </div>
 
@@ -273,8 +275,9 @@ export const Navbar = () => {
                                 <button
                                     onClick={() => setIsMenuOpen(false)}
                                     className="text-white p-2 hover:text-accent transition-colors"
+                                    aria-label="Cerrar menú"
                                 >
-                                    <X size={26} />
+                                    <X size={26} aria-hidden="true" />
                                 </button>
                             </div>
                         </div>

@@ -9,6 +9,19 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          'vendor-react': ['react', 'react-dom'],
+          'vendor-motion': ['framer-motion'],
+          'vendor-icons': ['lucide-react'],
+        },
+      },
+    },
+    // Increase chunk size warning to 600KB
+    chunkSizeWarningLimit: 600,
+  },
   server: {
     proxy: {
       '/scrape': {

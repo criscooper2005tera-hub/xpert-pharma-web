@@ -30,7 +30,15 @@
     content="https://xpertpharma.com.mx/wp-content/uploads/Logo-XpertFarma-Final-img.webp" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <!-- Load font async to avoid render-blocking -->
+  <link rel="preload" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap" as="style"
+    onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap">
+  </noscript>
+  <!-- Preload LCP hero image -->
+  <link rel="preload" href="./heroes/hero-sanchez.webp" as="image" fetchpriority="high">
 </head>
 
 <body>
